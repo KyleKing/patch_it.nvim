@@ -1,0 +1,21 @@
+# OS and Editor
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Lua
+luac.out
+
+# Neovim
+lazy-lock.json
+mason-lock.json
+deps/
+# mise
+.mise.local.toml
+
+# Git
+*.rej
+*.orig
