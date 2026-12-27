@@ -2,6 +2,11 @@
 
 lockfile_version = 1
 
+[[tools."cargo:emmylua_check"]]
+version = "0.24.0"
+backend = "cargo:emmylua_check"
+specifiers = ["0.24.0"]
+
 [[tools."cargo:selene"]]
 version = "0.31.0"
 backend = "cargo:selene"
@@ -61,11 +66,3 @@ url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/421
 checksum = "sha256:92ff0889e16324801bc072692974bb67f8161e62010fc90f96c62a17f81f32c7"
 url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.5.2/stylua-macos-aarch64.zip"
 url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/421901102"
-
-[[tools."ubi:EmmyLuaLs/emmylua-analyzer-rust"]]
-version = "0.24.0"
-backend = "ubi:EmmyLuaLs/emmylua-analyzer-rust"
-specifiers = ["0.24.0"]
-
-[tools."ubi:EmmyLuaLs/emmylua-analyzer-rust".options]
-exe = "emmylua_check"
